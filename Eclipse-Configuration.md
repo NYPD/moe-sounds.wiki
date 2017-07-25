@@ -1,4 +1,4 @@
-Skip whichever section does not apply to you.
+## Eclipse Project Configuration
 
 ### Git Configuration
 
@@ -6,16 +6,6 @@ Install the GUI friendly GitHub Desktop: https://desktop.github.com/
 Go Tools and Options (the cog icon on the top right) and click Options
 Change the Clone Path to your desired development directory: e.g. C:\Development\git
 Under Accounts, click Add account and log into your GitHub account
-
-### Node/Grunt Configuration
-
-Install node.js: https://nodejs.org/en/
-Open up your favorite terminal (CMD or cygwin) and install the Grunt command line using npm install -g grunt-cli in the terminal
-Navigate to the root project directory in the terminal e.g. cd C:\Development\git\moe-sounds
-Run npm install to install all the project dependencies (this should create a node_modules folder in the root folder)
-Don't worry about committing this, the .gitignore file should ignore this directory
-Run grunt watch in the root directory to kick of the grunt watch plugin, this is what auto compiles and moves files around as per the Gruntfile.js configuration
-This step has to be run every time you work on the project (if you want it to auto compile)
 
 ### Java Configuration
 
