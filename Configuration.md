@@ -3,4 +3,4 @@
 
 ## Project Configuration
 
-[Eclipse Configuration](/eclipse-configuration)
+[Eclipse Configuration](Eclipse-configuration)
