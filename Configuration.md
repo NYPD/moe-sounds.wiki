@@ -1,3 +1,6 @@
-## Project Configuration
+## Eclipse Configuration
+I think since eclipse neon, maven integration (M2Eclipse) has been included by default in the [download packages](https://eclipse.org/downloads/eclipse-packages/). This quick configuration tutorial should work in eclipse neon+.
 
-[Eclipse Configuration](Eclipse-configuration)
+Once you clone the repository to your preferred designated location, in eclipse go to `File > Import..` and select `Maven > Existing Maven Projects`. Once imported, everything should automatically be configured thanks to the pom.xml.
+
+Now we need to set up tomcat to be able to run this locally. Moe-sounds was created with Tomcat 8.5 but should with any newer instances of Tomcat as long as it supports the Java 8, the Servlet 3.0 spec, and the JSP/EL 2.2 spec. Go ahead and download the specific zip version from the [tomcat site](http://tomcat.apache.org/). If you are unsure which to get just stick with the latest Tomcat [8.5](http://tomcat.apache.org/download-80.cgi) and download the zip file under `Binary Distributions > Core > 64/32-bit Windows zip (pgp, md5, sha1)`. Once the zip file is downloaded and extracted somewhere on your computer e.g. `C:\development\tomcat`, go to `Window > Preferences > Server > Runtime Environments` then click on `Add.. > Apache > Apache Tomcat x.x`. Hit the `Next >` button then fill in where you downloaded and extracted the zip file to. Once you selected the directory click on `Finish`.
