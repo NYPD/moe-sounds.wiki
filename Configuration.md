@@ -7,6 +7,6 @@ Now we need to set up tomcat to be able to run this locally. Moe-sounds was crea
 
 With the server and project configured, we now need to hook em up. The previous step should have created a 'Servers' tab in your eclipse workspace with the Tomcat server you just set up. Right click the server and press `Add and Remove...`. Select the project from the left side (moe-sounds), click `Add>` so the project now appears on the right side in the `Configured:` section, then click `Finish` at the bottom.
 
-Tomcat and moe-sound are now both properly configured and can be ran by right clicking the Tomcat server and clicking `Start`, however, we still need to some project specific configuration.
+Tomcat and moe-sounds are now both properly configured and can be ran by right clicking the Tomcat server and clicking `Start`, however, we still need to some project specific configuration.
 
 ## Project Specific Configuration
